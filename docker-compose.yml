@@ -1,0 +1,84 @@
+# Dev compose: runs all five services with inter-service networking.
+# Kepler Twin is NOT exposed to the host — only the Gateway is.
+# Use scripts/run-all-dev.sh for a lightweight non-Docker alternative.
+
+services:
+  kepler-twin:
+    build:
+      context: ./kepler-twin
+    command: python -m uvicorn app.main:app --host 0.0.0.0 --port 9000
+    environment:
+      - KEPLER_TWIN_DB_PATH=/data/kepler-twin.sqlite3
+      - KEPLER_TWIN_SEED_ON_STARTUP=true
+    volumes:
+      - ./kepler-twin/data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9000/healthz').read()"]
+      interval: 2s
+      retries: 10
+
+  auth:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile
+    command: python -m uvicorn services.auth_server.app.main:app --host 0.0.0.0 --port 8001
+    environment:
+      - AUTH_DB_PATH=/data/auth.sqlite3
+      - AUTH_JWT_SIGNING_KEY_PATH=/data/keys/auth_ed25519.pem
+      - AUTH_JWT_ISSUER=http://auth:8001
+      - AUTH_MOBILE_PUSH_WEBHOOK_URL=http://mobile:8005/_webhook/push
+      - AUDIT_LOG_PATH=/audit
+    volumes:
+      - ./data:/data
+      - ./audit/storage:/audit
+    ports:
+      - "8001:8001"
+
+  pdp:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile
+    command: python -m uvicorn services.pdp.app.main:app --host 0.0.0.0 --port 8002
+    environment:
+      - PDP_AUTH_SERVER_URL=http://auth:8001
+      - PDP_POLICY_FILE_PATH=/app/config/policies/default.yaml
+      - PDP_RISK_CONFIG_PATH=/app/config/risk-signals.yaml
+      - AUDIT_LOG_PATH=/audit
+    volumes:
+      - ./audit/storage:/audit
+
+  mobile:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile
+    command: python -m uvicorn services.mobile_simulator.app.main:app --host 0.0.0.0 --port 8005
+    environment:
+      - MOBILE_AUTH_SERVER_URL=http://auth:8001
+      - MOBILE_DEVICE_KEY_PATH=/data/keys/mobile_ed25519.pem
+      - AUDIT_LOG_PATH=/audit
+    volumes:
+      - ./data:/data
+      - ./audit/storage:/audit
+    ports:
+      - "8005:8005"
+    depends_on:
+      - auth
+
+  gateway:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile
+    command: python -m uvicorn services.gateway.app.main:app --host 0.0.0.0 --port 8000
+    environment:
+      - GATEWAY_AUTH_SERVER_URL=http://auth:8001
+      - GATEWAY_PDP_URL=http://pdp:8002
+      - GATEWAY_KEPLER_URL=http://kepler-twin:9000
+      - AUDIT_LOG_PATH=/audit
+    volumes:
+      - ./audit/storage:/audit
+    ports:
+      - "8000:8000"
+    depends_on:
+      - auth
+      - pdp
+      - kepler-twin

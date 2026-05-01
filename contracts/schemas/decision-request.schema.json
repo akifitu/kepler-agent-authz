@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kepler.local/schemas/decision-request.json",
+  "title": "AuthZENDecisionRequest",
+  "description": "Kepler AuthZEN-aligned PDP request (compatible with OpenID AuthZEN draft).",
+  "type": "object",
+  "required": ["subject", "actor", "action", "resource", "context"],
+  "properties": {
+    "subject": {
+      "type": "object",
+      "required": ["type", "id"],
+      "properties": {
+        "type": { "type": "string", "const": "user" },
+        "id": { "type": "string" },
+        "properties": {
+          "type": "object",
+          "properties": {
+            "status": { "type": "string" }
+          },
+          "additionalProperties": true
+        }
+      }
+    },
+    "actor": {
+      "type": "object",
+      "required": ["type", "id"],
+      "properties": {
+        "type": { "type": "string", "const": "agent" },
+        "id": { "type": "string" },
+        "properties": {
+          "type": "object",
+          "properties": {
+            "trust_tier": { "type": "string" },
+            "is_active": { "type": "boolean" },
+            "version": { "type": "string" },
+            "model": { "type": "string" }
+          },
+          "additionalProperties": true
+        }
+      }
+    },
+    "action": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string" },
+        "properties": {
+          "type": "object",
+          "properties": {
+            "risk_tier": { "type": "string" }
+          },
+          "additionalProperties": true
+        }
+      }
+    },
+    "resource": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "type": "string" },
+        "id": { "type": "string" },
+        "properties": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "required": ["request_id", "token", "consent_state"],
+      "properties": {
+        "request_id": { "type": "string" },
+        "ip": { "type": "string" },
+        "user_agent": { "type": "string" },
+        "ts": { "type": "string", "format": "date-time" },
+        "token": { "type": "object" },
+        "consent_state": { "type": "object" },
+        "risk_signals": { "type": "object" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

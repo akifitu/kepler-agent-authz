@@ -1,0 +1,50 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+.venv/
+venv/
+.env
+.env.prod
+*.sqlite3
+*.db
+*.db-*
+audit/storage/*.jsonl
+runtime/
+downloads/
+logs/
+pids/
+*.log
+*.apk
+*.aab
+*.ipa
+data/keys/*.pem
+auth-server/keys/*.pem
+services/auth-server/keys/*.pem
+.pytest_cache/
+.pytest-cache-audit/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+.idea/
+.vscode/
+dist/
+build/
+kepler_agent_authz.egg-info/
+
+# Local thesis drafts and handoff artifacts; keep the public repository source-focused.
+Kaya_Akif_Senior_Design_Thesis*.docx
+Tez core/
+Tez core.zip
+Yapıştırılan metin*.txt
+identity_management_for_agentic_ai*.md
+mobile-app-logo.png
+thesis/
+
+# Legacy prototype kept locally; current implementation lives under services/auth_server.
+auth-server/

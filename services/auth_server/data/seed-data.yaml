@@ -1,0 +1,30 @@
+agents:
+  - client_id: agent-schedule-viewer
+    client_secret: local-dev-viewer-secret
+    client_name: Schedule Viewer Demo Agent
+    provider: demo.local
+    version: "1.0"
+    model: gpt-4o-mini
+    allowed_scopes:
+      - schedule.read
+      - student.info
+      - course.search
+    risk_tier_cap: low
+    trust_tier: tier1
+    is_active: true
+
+  - client_id: agent-course-helper
+    client_secret: local-dev-helper-secret
+    client_name: Course Enrollment Helper
+    provider: demo.local
+    version: "1.0"
+    model: claude-sonnet-4
+    allowed_scopes:
+      - schedule.read
+      - student.info
+      - course.search
+      - course.add
+      - course.drop
+    risk_tier_cap: high
+    trust_tier: tier2
+    is_active: true

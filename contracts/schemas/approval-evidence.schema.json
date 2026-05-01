@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kepler.local/schemas/approval-evidence.json",
+  "title": "ApprovalEvidence",
+  "description": "Device-signed attestation produced by the mobile trusted channel for a CIBA-style approval.",
+  "type": "object",
+  "required": ["device_id", "auth_req_id", "decision", "ts", "signature", "signature_alg"],
+  "properties": {
+    "device_id": { "type": "string" },
+    "auth_req_id": { "type": "string" },
+    "decision": { "type": "string", "enum": ["approve", "deny"] },
+    "ts": { "type": "string", "format": "date-time" },
+    "signature": { "type": "string", "description": "Base64url Ed25519 signature over JSON canonicalization of {device_id, auth_req_id, decision, ts}." },
+    "signature_alg": { "type": "string", "const": "Ed25519" },
+    "decision_channel": {
+      "type": "string",
+      "enum": ["mobile_session", "mobile_simulator"]
+    }
+  },
+  "additionalProperties": false
+}

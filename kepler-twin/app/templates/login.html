@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giriş — Kepler ÖBİS</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<div class="login-page">
+    <div class="login-card">
+        <div class="login-logo">
+            <div class="login-logo-circle">K</div>
+            <h2>Kepler ÖBİS</h2>
+            <p>Öğrenci Bilgi Sistemi</p>
+        </div>
+
+        <div class="login-error {% if error %}show{% endif %}">
+            {{ error if error else '' }}
+        </div>
+
+        <form method="post" action="/ui/login">
+            <div class="form-group">
+                <label for="student_number">Öğrenci Numarası</label>
+                <input type="text" id="student_number" name="student_number"
+                    placeholder="090220101"
+                    value="{{ student_number if student_number else '' }}"
+                    required autofocus />
+            </div>
+            <div class="form-group">
+                <label for="password">Parola</label>
+                <input type="password" id="password" name="password" placeholder="••••••••" required />
+            </div>
+            <button type="submit" class="login-btn">Giriş Yap</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>

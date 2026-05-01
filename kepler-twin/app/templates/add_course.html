@@ -1,0 +1,228 @@
+{% extends "base.html" %}
+{% block title %}Ders Kayıt — Kepler ÖBİS{% endblock %}
+
+{% block content %}
+<div class="breadcrumb">
+    Ana Görünüm / Ders Kayıt İşlemleri / <span>Ders Kayıt</span>
+</div>
+<h1 class="page-title">Ders CRN Kontrol</h1>
+
+{% set remaining = student.max_credits - student.total_credits %}
+{% set ratio = (student.total_credits / student.max_credits * 100) if student.max_credits else 0 %}
+<div class="credit-banner">
+    <div class="credit-banner-head">
+        <span><strong>{{ student.first_name }} {{ student.last_name }}</strong> ({{ student.student_number }})</span>
+        <span>
+            Kredi: <strong>{{ student.total_credits }} / {{ student.max_credits }}</strong> —
+            Kalan:
+            {% if remaining <= 0 %}
+                <span class="tag tag-red">{{ remaining }} (limit dolu)</span>
+            {% elif remaining < 6 %}
+                <span class="tag tag-amber">{{ remaining }} kredi</span>
+            {% else %}
+                <span class="tag tag-green">{{ remaining }} kredi</span>
+            {% endif %}
+        </span>
+    </div>
+    <div class="credit-bar"><div class="credit-fill" style="width: {{ ratio|round(1) }}%;"></div></div>
+</div>
+
+<div class="info-box">
+    Kontrol etmek istediğiniz CRN'leri giriniz. Kontrol sonrası seçili CRN'leri derse kayıt edebilirsiniz.
+</div>
+
+<div class="crn-grid" id="crnGrid">
+    {% for i in range(12) %}
+    <div class="crn-cell">
+        <input type="text" class="crn-input" placeholder="CRN Giriniz." maxlength="5" />
+        <button class="crn-remove" type="button" title="Temizle">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M19 13H5v-2h14v2z"/></svg>
+        </button>
+    </div>
+    {% endfor %}
+</div>
+
+<button id="checkBtn" class="action-btn action-btn-primary">Kontrol Et</button>
+
+<div id="resultsBox" style="display:none; margin-top:28px;">
+    <h2 class="section-title">Kontrol Sonuçları</h2>
+    <div class="info-box" style="background:#eaf0fb;border-color:#c5d6f0;color:#2c5282;">
+        Burada gelen sonuçlar anlık sonuçlardır, ÖİDB tarafından derslerde yapılan değişikliklere göre ders kayıt esnasında değişiklik gösterebilir.
+    </div>
+    <div id="resultsList"></div>
+    <button id="enrollBtn" class="action-btn action-btn-success" style="margin-top:16px;">Seçili CRN'leri Kaydet</button>
+</div>
+
+<div id="flashArea" style="margin-top:18px;"></div>
+
+<style>
+.crn-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:10px; margin-bottom:20px; max-width:900px; }
+.crn-cell { position:relative; display:flex; align-items:center; }
+.crn-input { flex:1; padding:8px 34px 8px 12px; border:1px solid #ccd4df; border-radius:4px; font-size:13px; }
+.crn-input:focus { outline:none; border-color:#1a3a5c; }
+.crn-remove { position:absolute; right:6px; top:50%; transform:translateY(-50%); background:#e53e3e; color:#fff; border:none; border-radius:50%; width:22px; height:22px; display:flex; align-items:center; justify-content:center; }
+.action-btn { padding:9px 20px; border:none; border-radius:4px; font-size:13px; font-weight:600; color:#fff; }
+.action-btn-primary { background:#1a3a5c; }
+.action-btn-primary:hover { background:#14304d; }
+.action-btn-success { background:#2f855a; }
+.action-btn-success:hover { background:#276749; }
+.action-btn-danger { background:#c53030; padding:5px 12px; font-size:12px; font-weight:500; }
+.action-btn-danger:hover { background:#9b2c2c; }
+.section-title { font-size:16px; font-weight:700; color:#1a3a5c; margin-bottom:12px; }
+.result-item { padding:6px 4px; font-size:13px; display:flex; align-items:center; gap:8px; }
+.result-item input[type=checkbox] { width:15px; height:15px; }
+.result-item.ok { color:#166534; }
+.result-item.bad { color:#991b1b; }
+.result-item.enrolled { color:#92400e; }
+.result-item.dropped { color:#6b7280; text-decoration:line-through; }
+.credit-banner { background:#f7fafc; border:1px solid #e2e8f0; border-left:3px solid #1a3a5c; border-radius:6px; padding:10px 14px; margin-bottom:14px; font-size:13px; color:#2d3748; }
+.credit-banner-head { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px; }
+.credit-bar { height:6px; background:#e2e8f0; border-radius:3px; overflow:hidden; }
+.credit-fill { height:100%; background:linear-gradient(90deg,#38a169,#2f855a); }
+.tag { padding:2px 8px; border-radius:10px; font-size:11px; font-weight:700; }
+.tag-red   { background:#fee2e2; color:#991b1b; }
+.tag-amber { background:#fef3c7; color:#92400e; }
+.tag-green { background:#d1fae5; color:#065f46; }
+.drop-btn { background:#c53030; color:#fff; border:none; border-radius:4px; padding:3px 10px; font-size:12px; font-weight:600; cursor:pointer; margin-left:6px; }
+.drop-btn:hover { background:#9b2c2c; }
+</style>
+
+<script>
+const studentNumber = "{{ student.student_number }}";
+
+document.querySelectorAll('.crn-remove').forEach((btn) => {
+    btn.addEventListener('click', () => {
+        btn.previousElementSibling.value = '';
+    });
+});
+
+async function fetchEnrolledCrns() {
+    try {
+        const res = await fetch(`/api/schedule/${studentNumber}`, { credentials: 'same-origin' });
+        if (!res.ok) return new Set();
+        const data = await res.json();
+        return new Set((data.items || []).map(c => String(c.crn)));
+    } catch {
+        return new Set();
+    }
+}
+
+async function checkCrn(crn, enrolledSet) {
+    const res = await fetch(`/api/courses/${crn}`);
+    if (!res.ok) return { crn, ok: false, reason: 'CRN bulunamadı' };
+    const c = await res.json();
+    if (enrolledSet.has(String(crn))) {
+        return { crn, course: c, ok: false, enrolled: true, reason: 'Bu derse zaten kayıtlısınız' };
+    }
+    if (c.enrolled_count >= c.capacity) {
+        return { crn, course: c, ok: false, reason: 'Kontenjan dolu' };
+    }
+    return { crn, course: c, ok: true };
+}
+
+document.getElementById('checkBtn').addEventListener('click', async () => {
+    const crns = Array.from(document.querySelectorAll('.crn-input'))
+        .map(i => i.value.trim()).filter(Boolean);
+    if (!crns.length) {
+        flash('error', 'Lütfen en az bir CRN giriniz.');
+        return;
+    }
+    const enrolled = await fetchEnrolledCrns();
+    const results = await Promise.all(crns.map(c => checkCrn(c, enrolled)));
+    renderResults(results);
+});
+
+function labelFor(r) {
+    return r.course
+        ? `${r.crn} (${r.course.course_code} ${r.course.course_number}: ${r.course.title} — ${r.course.credits} Kredi)`
+        : `${r.crn}`;
+}
+
+function renderResults(results) {
+    const list = document.getElementById('resultsList');
+    list.innerHTML = '';
+    for (const r of results) {
+        const el = document.createElement('div');
+        const label = labelFor(r);
+        if (r.enrolled) {
+            el.className = 'result-item enrolled';
+            el.dataset.crn = r.crn;
+            el.innerHTML =
+                `<span style="width:15px;display:inline-block;">●</span> ${label} — Bu derse zaten kayıtlısınız.` +
+                `<button class="drop-btn" data-crn="${r.crn}">Dersten Çık</button>`;
+        } else if (r.ok) {
+            el.className = 'result-item ok';
+            el.innerHTML =
+                `<input type="checkbox" data-crn="${r.crn}" checked /> ${label} CRN'li ders alınabilir.`;
+        } else {
+            el.className = 'result-item bad';
+            el.innerHTML =
+                `<span style="width:15px;display:inline-block;">✕</span> ${label} alınamıyor: <em>${r.reason}</em>`;
+        }
+        list.appendChild(el);
+    }
+
+    list.querySelectorAll('.drop-btn').forEach(btn => {
+        btn.addEventListener('click', () => handleDrop(btn));
+    });
+
+    document.getElementById('resultsBox').style.display = 'block';
+}
+
+async function handleDrop(btn) {
+    const crn = btn.dataset.crn;
+    const row = btn.closest('.result-item');
+    const code = row ? row.textContent.split('—')[0].trim() : crn;
+    if (!confirm(`${code}\n\nBu dersten çıkmak istediğinize emin misiniz? Bu işlem geri alınamaz.`)) {
+        return;
+    }
+    btn.disabled = true;
+    btn.textContent = 'Çıkılıyor…';
+    const res = await fetch(`/api/enrollments/${studentNumber}/${crn}`, {
+        method: 'DELETE',
+        credentials: 'same-origin',
+    });
+    const data = await res.json().catch(() => ({}));
+    if (res.ok) {
+        row.className = 'result-item dropped';
+        row.innerHTML = `<span style="width:15px;display:inline-block;">✓</span> ${crn} — Dersten çıkıldı.`;
+        flash('success', `${crn} CRN'li dersten çıkıldı.`);
+    } else {
+        btn.disabled = false;
+        btn.textContent = 'Dersten Çık';
+        flash('error', `Çıkış başarısız: ${data.detail || 'hata'}`);
+    }
+}
+
+document.getElementById('enrollBtn').addEventListener('click', async () => {
+    const boxes = document.querySelectorAll('#resultsList input[type=checkbox]:checked');
+    if (!boxes.length) { flash('error', 'Seçili CRN yok.'); return; }
+
+    const responses = [];
+    for (const box of boxes) {
+        const crn = box.dataset.crn;
+        const r = await fetch('/api/enrollments', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            credentials: 'same-origin',
+            body: JSON.stringify({ student_number: studentNumber, crn }),
+        });
+        const data = await r.json();
+        responses.push({ crn, ok: r.ok, data });
+    }
+    const ok = responses.filter(r => r.ok).map(r => r.crn);
+    const bad = responses.filter(r => !r.ok).map(r => `${r.crn} (${r.data.detail || 'hata'})`);
+
+    let msg = '';
+    if (ok.length) msg += `Eklendi: ${ok.join(', ')}. `;
+    if (bad.length) msg += `Eklenemedi: ${bad.join('; ')}.`;
+    flash(bad.length && !ok.length ? 'error' : 'success', msg);
+    if (ok.length) setTimeout(() => { window.location = '/ui/schedule'; }, 1500);
+});
+
+function flash(kind, msg) {
+    document.getElementById('flashArea').innerHTML =
+        `<div class="alert alert-${kind === 'error' ? 'error' : 'success'}">${msg}</div>`;
+}
+</script>
+{% endblock %}

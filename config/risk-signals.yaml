@@ -1,0 +1,19 @@
+# Static additive risk scoring. Keep simple for the thesis PoC.
+# Any signal contributes only if present in the PDP decision context.
+
+signals:
+  new_device:
+    score: 0.3
+  unusual_hour:
+    start_hour_utc: 23
+    end_hour_utc: 6
+    score: 0.2
+  high_velocity:
+    score: 0.4
+  cross_resource_pattern:
+    score: 0.5
+  # Same JTI seen multiple times within the Gateway's observation window.
+  # Not fatal on its own, but enough of a nudge that combined with another
+  # signal (e.g. unusual hour) it can cross the deny threshold.
+  replay_suspected:
+    score: 0.3

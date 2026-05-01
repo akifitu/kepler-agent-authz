@@ -1,0 +1,2666 @@
+registration_period:
+  semester: 2025-2026 Bahar
+  starts_at: '2026-02-01T00:00:00'
+  ends_at: '2026-09-30T23:59:59'
+  is_active: true
+students:
+- student_number: 090220101
+  first_name: Demo
+  last_name: Alice
+  email: alice@example.edu
+  department: Elektronik ve Haberleşme Mühendisliği
+  faculty: Elektrik-Elektronik Fakültesi
+  gpa: 3.12
+  total_credits: 15
+  max_credits: 30
+  password: local-alice-password
+- student_number: 090220102
+  first_name: Demo
+  last_name: Bob
+  email: bob@example.edu
+  department: Elektrik Mühendisliği
+  faculty: Elektrik-Elektronik Fakültesi
+  gpa: 3.45
+  total_credits: 15
+  max_credits: 30
+  password: local-bob-password
+courses:
+- crn: '21460'
+  course_code: EEF
+  course_number: '205'
+  title: Lojik Tasarıma Giriş
+  instructor: Ali Bahadır
+  credits: 4
+  capacity: 75
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '4102'
+- crn: '21466'
+  course_code: EEF
+  course_number: 205E
+  title: Introduction to Logic Design
+  instructor: Ahmet Can Erten
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5101'
+- crn: '21513'
+  course_code: EEF
+  course_number: '210'
+  title: Diferansiyel Denklemler
+  instructor: Mehmet Ali Sönmez
+  credits: 4
+  capacity: 60
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5202'
+- crn: '21518'
+  course_code: EEF
+  course_number: 210E
+  title: Differential Equations
+  instructor: Cemanur Aydınalp
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5104'
+- crn: '21522'
+  course_code: EEF
+  course_number: 210E
+  title: Differential Equations
+  instructor: Emre İşcan
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5102'
+- crn: '21525'
+  course_code: EEF
+  course_number: 210E
+  title: Differential Equations
+  instructor: Oğuz Kağan Işık
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5204'
+- crn: '21528'
+  course_code: EEF
+  course_number: 211E
+  title: Basics of Electrical Circuits
+  instructor: Emre Özer
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5102'
+- crn: '21531'
+  course_code: EEF
+  course_number: 211E
+  title: Basics of Electrical Circuits
+  instructor: Hasan Bülent Yağcı
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '2104'
+- crn: '21536'
+  course_code: EEF
+  course_number: 211E
+  title: Basics of Electrical Circuits
+  instructor: Muhammet Tahir Güneşer
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5202'
+- crn: '21597'
+  course_code: EEF
+  course_number: 221E
+  title: Basics of Elec. Circuits Lab.
+  instructor: Bora Döken
+  credits: 1
+  capacity: 48
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '10:29'
+  building: EEB
+  room: —
+- crn: '21600'
+  course_code: EEF
+  course_number: 221E
+  title: Basics of Elec. Circuits Lab.
+  instructor: İbrahim Çatalkaya
+  credits: 1
+  capacity: 48
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '14:29'
+  building: EEB
+  room: —
+- crn: '21602'
+  course_code: EEF
+  course_number: 221E
+  title: Basics of Elec. Circuits Lab.
+  instructor: İbrahim Çatalkaya
+  credits: 1
+  capacity: 48
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '14:30'
+  time_end: '16:29'
+  building: EEB
+  room: —
+- crn: '21604'
+  course_code: EEF
+  course_number: 221E
+  title: Basics of Elec. Circuits Lab.
+  instructor: Mehmet Ali Sönmez
+  credits: 1
+  capacity: 144
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '10:30'
+  time_end: '12:29'
+  building: EEB
+  room: —
+- crn: '21608'
+  course_code: EEF
+  course_number: 221E
+  title: Basics of Elec. Circuits Lab.
+  instructor: Bora Döken
+  credits: 1
+  capacity: 48
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '14:29'
+  building: EEB
+  room: —
+- crn: '21611'
+  course_code: EEF
+  course_number: 221E
+  title: Basics of Elec. Circuits Lab.
+  instructor: Ali Bahadır
+  credits: 1
+  capacity: 48
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '14:29'
+  building: EEB
+  room: —
+- crn: '21614'
+  course_code: EEF
+  course_number: 221E
+  title: Basics of Elec. Circuits Lab.
+  instructor: Mehmet Ali Sönmez
+  credits: 1
+  capacity: 144
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '10:30'
+  time_end: '12:29'
+  building: EEB
+  room: —
+- crn: '21625'
+  course_code: EEF
+  course_number: 221E
+  title: Basics of Elec. Circuits Lab.
+  instructor: Ali Bahadır
+  credits: 1
+  capacity: 48
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '14:30'
+  time_end: '16:29'
+  building: EEB
+  room: —
+- crn: '21627'
+  course_code: EEF
+  course_number: 221E
+  title: Basics of Elec. Circuits Lab.
+  instructor: Metin Hüner
+  credits: 1
+  capacity: 48
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '15:59'
+  building: EEB
+  room: —
+- crn: '21629'
+  course_code: EEF
+  course_number: 221E
+  title: Basics of Elec. Circuits Lab.
+  instructor: Hasan Bülent Yağcı
+  credits: 1
+  capacity: 48
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '10:29'
+  building: EEB
+  room: —
+- crn: '21631'
+  course_code: EEF
+  course_number: '232'
+  title: Devre ve Sistem Analizi
+  instructor: Neslihan Serap Şengör
+  credits: 4
+  capacity: 85
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '13:30'
+  time_end: '16:29'
+  building: EEB
+  room: '5102'
+- crn: '21633'
+  course_code: EEF
+  course_number: '232'
+  title: Devre ve Sistem Analizi
+  instructor: Mürvet Kırcı
+  credits: 4
+  capacity: 85
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '13:30'
+  time_end: '16:29'
+  building: EEB
+  room: '2102'
+- crn: '21635'
+  course_code: EEF
+  course_number: '232'
+  title: Devre ve Sistem Analizi
+  instructor: Yüksel Çakır
+  credits: 4
+  capacity: 85
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '13:30'
+  time_end: '16:29'
+  building: EEB
+  room: '5304'
+- crn: '21639'
+  course_code: EEF
+  course_number: 232E
+  title: Circuit and System Analysis
+  instructor: Onur Ferhanoğlu
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '13:30'
+  time_end: '16:29'
+  building: EEB
+  room: '5104'
+- crn: '21641'
+  course_code: EEF
+  course_number: 232E
+  title: Circuit and System Analysis
+  instructor: Metin Hüner
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '13:30'
+  time_end: '16:29'
+  building: EEB
+  room: '5204'
+- crn: '21643'
+  course_code: EEF
+  course_number: 232E
+  title: Circuit and System Analysis
+  instructor: Müştak Erhan Yalçın
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '13:30'
+  time_end: '16:29'
+  building: EEB
+  room: '5302'
+- crn: '21644'
+  course_code: EEF
+  course_number: 232E
+  title: Circuit and System Analysis
+  instructor: Bilgi Görkem Yazgaç
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '13:30'
+  time_end: '16:29'
+  building: EEB
+  room: '5202'
+- crn: '21651'
+  course_code: EEF
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Ibraheem Abdullah Mohammed Shayea
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '2102'
+- crn: '21652'
+  course_code: EEF
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Müjde Güzelkaya
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5204'
+- crn: '21653'
+  course_code: EEF
+  course_number: '281'
+  title: Lineer Cebir ve Uygulamaları
+  instructor: Semih Beyçimen
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '2102'
+- crn: '21654'
+  course_code: EEF
+  course_number: '281'
+  title: Lineer Cebir ve Uygulamaları
+  instructor: Muhammed İsmail Pençe
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5201'
+- crn: '21655'
+  course_code: EEF
+  course_number: 281E
+  title: Linear Algebra & Applications
+  instructor: Emre İşcan
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5207'
+- crn: '21656'
+  course_code: EEF
+  course_number: 281E
+  title: Linear Algebra & Applications
+  instructor: Vasil Tabatadze
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5203'
+- crn: '21657'
+  course_code: EEF
+  course_number: 281E
+  title: Linear Algebra & Applications
+  instructor: Gülşah Yıldız Altıntaş
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5301'
+- crn: '21658'
+  course_code: EEF
+  course_number: 281E
+  title: Linear Algebra & Applications
+  instructor: Ahmet Onat
+  credits: 4
+  capacity: 70
+  department: EEF
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '2106'
+- crn: '21959'
+  course_code: EHB
+  course_number: '208'
+  title: Veri Yapıları ve Programlama
+  instructor: Ali Bahadır
+  credits: 4
+  capacity: 60
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '16:59'
+  building: EEB
+  room: '5102'
+- crn: '21960'
+  course_code: EHB
+  course_number: 208E
+  title: Data Structures & Programming
+  instructor: Bora Döken
+  credits: 4
+  capacity: 60
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '16:59'
+  building: EEB
+  room: '5204'
+- crn: '21968'
+  course_code: EHB
+  course_number: 208E
+  title: Data Structures & Programming
+  instructor: Kadir Özlem
+  credits: 4
+  capacity: 60
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '16:59'
+  building: EEB
+  room: '5304'
+- crn: '21971'
+  course_code: EHB
+  course_number: 222E
+  title: Introduction to Electronics
+  instructor: Muhammet Tahir Güneşer
+  credits: 4
+  capacity: 70
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '4102'
+- crn: '21990'
+  course_code: EHB
+  course_number: 227E
+  title: Introduction to Optics
+  instructor: Fatma İnci Çilesiz
+  credits: 4
+  capacity: 60
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5203'
+- crn: '21993'
+  course_code: EHB
+  course_number: '308'
+  title: Haberleşme-II
+  instructor: İbrahim Altunbaş
+  credits: 3
+  capacity: 85
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5104'
+- crn: '21996'
+  course_code: EHB
+  course_number: 308E
+  title: Communication II
+  instructor: Mehmet Can
+  credits: 3
+  capacity: 80
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '4104'
+- crn: '21999'
+  course_code: EHB
+  course_number: 308E
+  title: Communication II
+  instructor: Ferkan Yılmaz
+  credits: 3
+  capacity: 80
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5103'
+- crn: '22002'
+  course_code: EHB
+  course_number: 311E
+  title: Intr.to Electronics Laboratory
+  instructor: Ali Bahadır
+  credits: 1
+  capacity: 60
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '10:30'
+  time_end: '12:29'
+  building: EEB
+  room: —
+- crn: '22004'
+  course_code: EHB
+  course_number: 311E
+  title: Intr.to Electronics Laboratory
+  instructor: Hasan Bülent Yağcı
+  credits: 1
+  capacity: 48
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '10:30'
+  time_end: '12:29'
+  building: EEB
+  room: —
+- crn: '22005'
+  course_code: EHB
+  course_number: 311E
+  title: Intr.to Electronics Laboratory
+  instructor: Hasan Bülent Yağcı
+  credits: 1
+  capacity: 48
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '15:59'
+  building: EEB
+  room: —
+- crn: '22006'
+  course_code: EHB
+  course_number: 311E
+  title: Intr.to Electronics Laboratory
+  instructor: Bilgi Görkem Yazgaç
+  credits: 1
+  capacity: 48
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '15:59'
+  building: EEB
+  room: —
+- crn: '22007'
+  course_code: EHB
+  course_number: 322E
+  title: Digital Electronic Circuits
+  instructor: Sheıda Farajı
+  credits: 3
+  capacity: 70
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '6309'
+- crn: '22010'
+  course_code: EHB
+  course_number: 322E
+  title: Digital Electronic Circuits
+  instructor: Mustafa Altun
+  credits: 3
+  capacity: 70
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '4102'
+- crn: '22014'
+  course_code: EHB
+  course_number: 322E
+  title: Digital Electronic Circuits
+  instructor: Nil Banu Tarım
+  credits: 3
+  capacity: 70
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5203'
+- crn: '23602'
+  course_code: EHB
+  course_number: 332E
+  title: Network Synthesis
+  instructor: Ece Olcay Güneş
+  credits: 3
+  capacity: 50
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5203'
+- crn: '22017'
+  course_code: EHB
+  course_number: 334E
+  title: Random Signals and Noise
+  instructor: Tayfun Akgül
+  credits: 3
+  capacity: 50
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '4102'
+- crn: '23603'
+  course_code: EHB
+  course_number: 354E
+  title: Object Oriented Programming
+  instructor: Mehmet Çayören
+  credits: 3
+  capacity: 80
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '2106'
+- crn: '22020'
+  course_code: EHB
+  course_number: '362'
+  title: Mikrodalga Mühendisliği
+  instructor: Mesut Kartal
+  credits: 3
+  capacity: 85
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5302'
+- crn: '22021'
+  course_code: EHB
+  course_number: 362E
+  title: Microwave Engineering
+  instructor: Mehmet Çayören
+  credits: 3
+  capacity: 80
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5104'
+- crn: '22022'
+  course_code: EHB
+  course_number: 362E
+  title: Microwave Engineering
+  instructor: Mehmet Nuri Akıncı
+  credits: 3
+  capacity: 80
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '2106'
+- crn: '22026'
+  course_code: EHB
+  course_number: 420E
+  title: Artificial Neural Networks
+  instructor: İsa Yıldırım
+  credits: 3
+  capacity: 70
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '16:59'
+  building: EEB
+  room: '6309'
+- crn: '22028'
+  course_code: EHB
+  course_number: 420E
+  title: Artificial Neural Networks
+  instructor: Ömer Melih Gül
+  credits: 3
+  capacity: 70
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '16:59'
+  building: EEB
+  room: '2106'
+- crn: '22030'
+  course_code: EHB
+  course_number: 425E
+  title: VLSI Circuit Design II
+  instructor: Sıddıka Berna Örs Yalçın
+  credits: 4
+  capacity: 35
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5105'
+- crn: '22032'
+  course_code: EHB
+  course_number: 427E
+  title: Microelectronics Technology
+  instructor: Ahmet Can Erten
+  credits: 3
+  capacity: 50
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5203'
+- crn: '22033'
+  course_code: EHB
+  course_number: 429E
+  title: Communication Electronic Circuits
+  instructor: Hasan Bülent Yağcı
+  credits: 3
+  capacity: 70
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5107'
+- crn: '22034'
+  course_code: EHB
+  course_number: 431E
+  title: Design & Appl.Digital Com.Sys.
+  instructor: Hakan Ali Çırpan
+  credits: 4
+  capacity: 20
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '12:29'
+  building: EEB
+  room: '5303'
+- crn: '25427'
+  course_code: EHB
+  course_number: 433E
+  title: Digital Filters and Systems
+  instructor: Adnan Orduyılmaz
+  credits: 3
+  capacity: 50
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '16:59'
+  building: EEB
+  room: '2104'
+- crn: '22035'
+  course_code: EHB
+  course_number: '437'
+  title: Biyomedikal Düzenler
+  instructor: Zümray Ölmez
+  credits: 3
+  capacity: 50
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '13:30'
+  time_end: '16:29'
+  building: EEB
+  room: '5105'
+- crn: '22036'
+  course_code: EHB
+  course_number: 440E
+  title: Comp.Aided Devices in Medicine
+  instructor: Onur Ergen
+  credits: 3
+  capacity: 75
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '2102'
+- crn: '22037'
+  course_code: EHB
+  course_number: '445'
+  title: Tıbbi Enstr. Tasarım ve Uyg.
+  instructor: Tamer Ölmez
+  credits: 4
+  capacity: 20
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '16:29'
+  building: EEB
+  room: '5203'
+- crn: '22038'
+  course_code: EHB
+  course_number: 453E
+  title: Intr.to Mobile Communications
+  instructor: Mustafa Ergen
+  credits: 3
+  capacity: 50
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5205'
+- crn: '22039'
+  course_code: EHB
+  course_number: '455'
+  title: Mikrodenetleyici Tem.Sist.Tas.
+  instructor: Tamer Ölmez
+  credits: 3
+  capacity: 60
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '2102'
+- crn: '22040'
+  course_code: EHB
+  course_number: 456E
+  title: Antennas
+  instructor: Kamil Karaçuha
+  credits: 3
+  capacity: 77
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5204'
+- crn: '22041'
+  course_code: EHB
+  course_number: 456E
+  title: Antennas
+  instructor: Semih Doğu
+  credits: 3
+  capacity: 77
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5102'
+- crn: '22043'
+  course_code: EHB
+  course_number: 464E
+  title: Satellite Communications
+  instructor: Mesut Kartal
+  credits: 3
+  capacity: 60
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5303'
+- crn: '23604'
+  course_code: EHB
+  course_number: 465E
+  title: Fiberoptic Com. Systems
+  instructor: Onur Kurt
+  credits: 3
+  capacity: 60
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5102'
+- crn: '23606'
+  course_code: EHB
+  course_number: 466E
+  title: Remote Sensing
+  instructor: İbrahim Çatalkaya
+  credits: 3
+  capacity: 50
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5201'
+- crn: '23607'
+  course_code: EHB
+  course_number: 474E
+  title: Introduction to Optimization
+  instructor: Mehmet Nuri Akıncı
+  credits: 3
+  capacity: 85
+  department: EHB
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5104'
+- crn: '21659'
+  course_code: ELK
+  course_number: '221'
+  title: Elektrik Mühen. Temelleri
+  instructor: Fatma Gül Bağrıyanık
+  credits: 4
+  capacity: 40
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5205'
+- crn: '21660'
+  course_code: ELK
+  course_number: '221'
+  title: Elektrik Mühen. Temelleri
+  instructor: Ali Sinan Çabuk
+  credits: 4
+  capacity: 40
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '4104'
+- crn: '21661'
+  course_code: ELK
+  course_number: 221E
+  title: Fundamentals of Electric. Eng.
+  instructor: Cavit Fatih Küçüktezcan
+  credits: 4
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '1303'
+- crn: '21664'
+  course_code: ELK
+  course_number: 221E
+  title: Fundamentals of Electric. Eng.
+  instructor: Ali Sinan Çabuk
+  credits: 4
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '2102'
+- crn: '21678'
+  course_code: ELK
+  course_number: 221E
+  title: Fundamentals of Electric. Eng.
+  instructor: Zehra Elif Batman
+  credits: 4
+  capacity: 60
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5101'
+- crn: '21681'
+  course_code: ELK
+  course_number: '226'
+  title: Elektrik-Elektronik Müh. Tem.
+  instructor: Ali Saffet Altay
+  credits: 4
+  capacity: 60
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5103'
+- crn: '21683'
+  course_code: ELK
+  course_number: '226'
+  title: Elektrik-Elektronik Müh. Tem.
+  instructor: Ali Sinan Çabuk
+  credits: 4
+  capacity: 60
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '6309'
+- crn: '21687'
+  course_code: ELK
+  course_number: '226'
+  title: Elektrik-Elektronik Müh. Tem.
+  instructor: Murat İmeryüz
+  credits: 4
+  capacity: 80
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '11:29'
+  building: MKB
+  room: A363
+- crn: '21692'
+  course_code: ELK
+  course_number: '226'
+  title: Elektrik-Elektronik Müh. Tem.
+  instructor: Ali Saffet Altay
+  credits: 4
+  capacity: 60
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '2104'
+- crn: '21694'
+  course_code: ELK
+  course_number: 226E
+  title: Fund.of Electri.& Electro.Eng.
+  instructor: Yusuf Yaşa
+  credits: 4
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5105'
+- crn: '21697'
+  course_code: ELK
+  course_number: 234E
+  title: Thermodynamics &Hydrodynamics
+  instructor: Ahmet Cansız
+  credits: 4
+  capacity: 60
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5201'
+- crn: '21706'
+  course_code: ELK
+  course_number: 308E
+  title: Comp. Networks for Power Syst.
+  instructor: Cavit Fatih Küçüktezcan
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5303'
+- crn: '21709'
+  course_code: ELK
+  course_number: '312'
+  title: Yüksek Gerilim Tekniği
+  instructor: Şükran Emel Önal
+  credits: 3
+  capacity: 55
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5304'
+- crn: '21714'
+  course_code: ELK
+  course_number: '312'
+  title: Yüksek Gerilim Tekniği
+  instructor: Özcan Kalenderli
+  credits: 3
+  capacity: 55
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5202'
+- crn: '21716'
+  course_code: ELK
+  course_number: 312E
+  title: High Voltage Technique
+  instructor: Suat İlhan
+  credits: 3
+  capacity: 70
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5302'
+- crn: '21718'
+  course_code: ELK
+  course_number: '322'
+  title: Enerji İletim Sistemleri
+  instructor: Canan Karatekin
+  credits: 3
+  capacity: 45
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5307'
+- crn: '21720'
+  course_code: ELK
+  course_number: '322'
+  title: Enerji İletim Sistemleri
+  instructor: Emine Ayaz
+  credits: 3
+  capacity: 45
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5301'
+- crn: '21722'
+  course_code: ELK
+  course_number: 322E
+  title: Power Transmission Systems
+  instructor: Veysel Murat İstemihan Genç
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5303'
+- crn: '21724'
+  course_code: ELK
+  course_number: 322E
+  title: Power Transmission Systems
+  instructor: Zehra Elif Batman
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5305'
+- crn: '21727'
+  course_code: ELK
+  course_number: 336E
+  title: Quantum Computation
+  instructor: Deniz Türkpençe
+  credits: 3
+  capacity: 70
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '16:59'
+  building: EEB
+  room: '5302'
+- crn: '21732'
+  course_code: ELK
+  course_number: '342'
+  title: Güç Elektroniği Laboratuvarı
+  instructor: Mehmet Onur Gülbahçe
+  credits: 1
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:30'
+  time_end: '16:29'
+  building: EEB
+  room: —
+- crn: '21735'
+  course_code: ELK
+  course_number: '342'
+  title: Güç Elektroniği Laboratuvarı
+  instructor: Derya Ahmet Kocabaş
+  credits: 1
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '10:30'
+  time_end: '12:29'
+  building: EEB
+  room: —
+- crn: '21737'
+  course_code: ELK
+  course_number: '342'
+  title: Güç Elektroniği Laboratuvarı
+  instructor: Mehmet Onur Gülbahçe
+  credits: 1
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '14:29'
+  building: EEB
+  room: —
+- crn: '21739'
+  course_code: ELK
+  course_number: 342E
+  title: Power Electronics Laboratory
+  instructor: Salih Barış Öztürk
+  credits: 1
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '10:29'
+  building: EEB
+  room: —
+- crn: '21741'
+  course_code: ELK
+  course_number: 342E
+  title: Power Electronics Laboratory
+  instructor: Mehmet Onur Gülbahçe
+  credits: 1
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '10:29'
+  building: EEB
+  room: —
+- crn: '21743'
+  course_code: ELK
+  course_number: 346E
+  title: Data Acquisition&Embed. Syst.
+  instructor: Aydın Tarık Zengin
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5305'
+- crn: '21747'
+  course_code: ELK
+  course_number: '356'
+  title: Elektrik Makinaları
+  instructor: Derya Ahmet Kocabaş
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5305'
+- crn: '21750'
+  course_code: ELK
+  course_number: '356'
+  title: Elektrik Makinaları
+  instructor: Güven Kömürgöz Kırış
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5303'
+- crn: '21751'
+  course_code: ELK
+  course_number: 356E
+  title: Electrical Machines
+  instructor: Lale Ergene
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5307'
+- crn: '21753'
+  course_code: ELK
+  course_number: 364E
+  title: Fund. of Super Conductivity
+  instructor: Ahmet Cansız
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '4102'
+- crn: '21755'
+  course_code: ELK
+  course_number: '406'
+  title: Elektrik Enerjisi Dağıtımı
+  instructor: Belgin Türkay
+  credits: 3
+  capacity: 40
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5301'
+- crn: '21756'
+  course_code: ELK
+  course_number: '406'
+  title: Elektrik Enerjisi Dağıtımı
+  instructor: Fatma Gül Bağrıyanık
+  credits: 3
+  capacity: 40
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5303'
+- crn: '21758'
+  course_code: ELK
+  course_number: '406'
+  title: Elektrik Enerjisi Dağıtımı
+  instructor: Ömer Gül
+  credits: 3
+  capacity: 40
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5305'
+- crn: '21759'
+  course_code: ELK
+  course_number: 406E
+  title: Distribution of Electr. Energy
+  instructor: Mustafa Bağrıyanık
+  credits: 3
+  capacity: 45
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5307'
+- crn: '21761'
+  course_code: ELK
+  course_number: '414'
+  title: Elk. Mak. Aşırı Zorlanmalar
+  instructor: Güven Kömürgöz Kırış
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5307'
+- crn: '21764'
+  course_code: ELK
+  course_number: '420'
+  title: Elektrik Dağıtım Otomas. Lab.
+  instructor: Fatma Gül Bağrıyanık
+  credits: 1
+  capacity: 35
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '14:30'
+  time_end: '16:29'
+  building: EEB
+  room: —
+- crn: '21772'
+  course_code: ELK
+  course_number: '420'
+  title: Elektrik Dağıtım Otomas. Lab.
+  instructor: Fatma Gül Bağrıyanık
+  credits: 1
+  capacity: 35
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '14:29'
+  building: EEB
+  room: —
+- crn: '21774'
+  course_code: ELK
+  course_number: 420E
+  title: Electr. Distrib. Autom. Lab.
+  instructor: Zehra Elif Batman
+  credits: 1
+  capacity: 35
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '14:29'
+  building: EEB
+  room: —
+- crn: '21777'
+  course_code: ELK
+  course_number: 420E
+  title: Electr. Distrib. Autom. Lab.
+  instructor: Zehra Elif Batman
+  credits: 1
+  capacity: 40
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:30'
+  time_end: '16:29'
+  building: EEB
+  room: —
+- crn: '21780'
+  course_code: ELK
+  course_number: '428'
+  title: Elektrikli ve Karma Taşıtlar
+  instructor: Murat Yılmaz
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5303'
+- crn: '21783'
+  course_code: ELK
+  course_number: 453E
+  title: Ind. Appl. of Power Electron.
+  instructor: Salih Barış Öztürk
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5305'
+- crn: '21789'
+  course_code: ELK
+  course_number: '458'
+  title: Elektrik Mühendisliği Projesi
+  instructor: Mehmet Onur Gülbahçe
+  credits: 4
+  capacity: 15
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '1301'
+- crn: '21791'
+  course_code: ELK
+  course_number: '458'
+  title: Elektrik Mühendisliği Projesi
+  instructor: Banu Uçar
+  credits: 4
+  capacity: 15
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5301'
+- crn: '21792'
+  course_code: ELK
+  course_number: 458E
+  title: Electrical Engineering Project
+  instructor: Suat İlhan
+  credits: 4
+  capacity: 15
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5305'
+- crn: '21793'
+  course_code: ELK
+  course_number: 458E
+  title: Electrical Engineering Project
+  instructor: Derya Ahmet Kocabaş
+  credits: 4
+  capacity: 15
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5307'
+- crn: '21794'
+  course_code: ELK
+  course_number: 458E
+  title: Electrical Engineering Project
+  instructor: Emre Özer
+  credits: 4
+  capacity: 20
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5205'
+- crn: '21795'
+  course_code: ELK
+  course_number: 458E
+  title: Electrical Engineering Project
+  instructor: Lale Erdem Atılgan
+  credits: 4
+  capacity: 15
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5201'
+- crn: '23595'
+  course_code: ELK
+  course_number: 463E
+  title: Overvolt. & Insulation Coord.
+  instructor: Suat İlhan
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5201'
+- crn: '21797'
+  course_code: ELK
+  course_number: '464'
+  title: Elk. Tesislerinde Koruma Tek.
+  instructor: Hatice Lale Zeynelgil
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5305'
+- crn: '21798'
+  course_code: ELK
+  course_number: 472E
+  title: Renewable Energy Systems
+  instructor: Deniz Yıldırım
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: Z4
+- crn: '21799'
+  course_code: ELK
+  course_number: 474E
+  title: Power Syst. Contr. & Commun.
+  instructor: Cavit Fatih Küçüktezcan
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5307'
+- crn: '21801'
+  course_code: ELK
+  course_number: '488'
+  title: Elektrikli Sürücü Sistemleri
+  instructor: Murat İmeryüz
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5301'
+- crn: '21802'
+  course_code: ELK
+  course_number: 488E
+  title: Electric Drive Systems
+  instructor: Derya Ahmet Kocabaş
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: EEB
+  room: '5305'
+- crn: '21803'
+  course_code: ELK
+  course_number: 493E
+  title: Lighting Tech.&Photometry Lab.
+  instructor: Lale Erdem Atılgan
+  credits: 1
+  capacity: 25
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '12:30'
+  time_end: '15:29'
+  building: EEB
+  room: '5301'
+- crn: '21805'
+  course_code: ELK
+  course_number: 496E
+  title: Power Syst. Dyn. & Stability
+  instructor: Veysel Murat İstemihan Genç
+  credits: 3
+  capacity: 50
+  department: ELK
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 09:30
+  time_end: '12:29'
+  building: EEB
+  room: '5301'
+- crn: '24123'
+  course_code: MAT
+  course_number: 103E
+  title: Mathematics I
+  instructor: Derya Altıntan
+  credits: 4
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 09:00
+  time_end: '13:59'
+  building: BPB
+  room: —
+- crn: '24131'
+  course_code: MAT
+  course_number: 104E
+  title: Mathematics II
+  instructor: Derya Altıntan
+  credits: 4
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 09:00
+  time_end: '13:59'
+  building: BPB
+  room: —
+- crn: '23487'
+  course_code: MAT
+  course_number: 115E
+  title: Intro. to Programming Language
+  instructor: Evren Tanrıöver
+  credits: 4
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '12:29'
+  building: FEB
+  room: OBL3
+- crn: '23492'
+  course_code: MAT
+  course_number: 115E
+  title: Intro. to Programming Language
+  instructor: Evren Tanrıöver
+  credits: 4
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '13:30'
+  time_end: '17:29'
+  building: FEB
+  room: OBL3
+- crn: '23505'
+  course_code: MAT
+  course_number: '117'
+  title: Matematik Müh. Giriş ve Etik
+  instructor: Sevgi Harman
+  credits: 4
+  capacity: 80
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '13:30'
+  time_end: '15:29'
+  building: FEB
+  room: D104
+- crn: '25255'
+  course_code: MAT
+  course_number: '148'
+  title: Ayrık Matematik
+  instructor: Burak Yıldıran Stodolsky
+  credits: 4
+  capacity: 65
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '14:30'
+  time_end: '17:29'
+  building: YDY
+  room: '177'
+- crn: '23526'
+  course_code: MAT
+  course_number: 148E
+  title: Discrete Mathematics
+  instructor: Burak Yıldıran Stodolsky
+  credits: 4
+  capacity: 65
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: FEB
+  room: D304
+- crn: '23047'
+  course_code: MAT
+  course_number: '202'
+  title: Sayısal Yöntemler
+  instructor: Birgül Benli
+  credits: 4
+  capacity: 86
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '14:30'
+  time_end: '17:29'
+  building: MDB
+  room: A102
+- crn: '22784'
+  course_code: MAT
+  course_number: 202E
+  title: Numerical Methods
+  instructor: İhsan Burak Kulga
+  credits: 4
+  capacity: 80
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '13:30'
+  time_end: '16:29'
+  building: MDB
+  room: B204
+- crn: '22820'
+  course_code: MAT
+  course_number: 202E
+  title: Numerical Methods
+  instructor: Mustafa Emin Demirbağ
+  credits: 4
+  capacity: 71
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '11:29'
+  building: MDB
+  room: A105
+- crn: '22989'
+  course_code: MAT
+  course_number: 202E
+  title: Numerical Methods
+  instructor: Aytaç Arıkoğlu
+  credits: 4
+  capacity: 60
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '14:30'
+  time_end: '17:29'
+  building: MEDC
+  room: ZA1
+- crn: '22991'
+  course_code: MAT
+  course_number: 202E
+  title: Numerical Methods
+  instructor: Bülent Tutkun
+  credits: 4
+  capacity: 50
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: MEDC
+  room: 2D16
+- crn: '23261'
+  course_code: MAT
+  course_number: 202E
+  title: Numerical Methods
+  instructor: Bahtiyar Efe
+  credits: 4
+  capacity: 70
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: 08:30
+  time_end: '11:29'
+  building: MEDC
+  room: ZD2
+- crn: '24308'
+  course_code: MAT
+  course_number: 202E
+  title: Numerical Methods
+  instructor: İkilem Göcek
+  credits: 4
+  capacity: 40
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: MKB
+  room: D381A
+- crn: '24310'
+  course_code: MAT
+  course_number: 202E
+  title: Numerical Methods
+  instructor: İpek Yalçın Eniş
+  credits: 4
+  capacity: 41
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '13:30'
+  time_end: '16:29'
+  building: MKB
+  room: D361A
+- crn: '22331'
+  course_code: MAT
+  course_number: 210E
+  title: Engineering Mathematics
+  instructor: Kürşat Hasözdemir
+  credits: 4
+  capacity: 65
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '11:30'
+  time_end: '15:29'
+  building: MDB
+  room: A204
+- crn: '22338'
+  course_code: MAT
+  course_number: 210E
+  title: Engineering Mathematics
+  instructor: Kürşat Hasözdemir
+  credits: 4
+  capacity: 65
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '12:29'
+  building: MDB
+  room: A204
+- crn: '24089'
+  course_code: MAT
+  course_number: 210E
+  title: Engineering Mathematics
+  instructor: Ahmet Göncü
+  credits: 4
+  capacity: 90
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '12:29'
+  building: MSB
+  room: '204'
+- crn: '25395'
+  course_code: MAT
+  course_number: 210E
+  title: Engineering Mathematics
+  instructor: Sabire Cömert
+  credits: 4
+  capacity: 20
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '17:30'
+  time_end: '21:29'
+  building: DZB
+  room: —
+- crn: '23536'
+  course_code: MAT
+  course_number: 221E
+  title: Probability Theory
+  instructor: Burhaneddin İzgi
+  credits: 4
+  capacity: 60
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '13:30'
+  time_end: '16:29'
+  building: FEB
+  room: L400
+- crn: '23538'
+  course_code: MAT
+  course_number: '226'
+  title: Veri Yapıları
+  instructor: Evren Tanrıöver
+  credits: 4
+  capacity: 65
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: FEB
+  room: D103
+- crn: '23540'
+  course_code: MAT
+  course_number: 226E
+  title: Data Structures
+  instructor: İzzet Göksel
+  credits: 4
+  capacity: 55
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: FEB
+  room: D203
+- crn: '23543'
+  course_code: MAT
+  course_number: 234E
+  title: Partial Differential Equations
+  instructor: Cihangir Özemir
+  credits: 4
+  capacity: 100
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 09:30
+  time_end: '12:29'
+  building: YDY
+  room: '177'
+- crn: '23545'
+  course_code: MAT
+  course_number: 244E
+  title: Statistics
+  instructor: Atabey Kaygun
+  credits: 4
+  capacity: 110
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: YDY
+  room: '176'
+- crn: '22992'
+  course_code: MAT
+  course_number: '261'
+  title: Lineer Cebir
+  instructor: Egnar Özdikililer
+  credits: 4
+  capacity: 80
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: MEDC
+  room: ZA1
+- crn: '22995'
+  course_code: MAT
+  course_number: 261E
+  title: Linear Algebra
+  instructor: Egnar Özdikililer
+  credits: 4
+  capacity: 95
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: MEDC
+  room: ZA1
+- crn: '23550'
+  course_code: MAT
+  course_number: 264E
+  title: Computational Mathematics
+  instructor: Ersin Özuğurlu
+  credits: 4
+  capacity: 60
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '11:30'
+  time_end: '14:29'
+  building: FEB
+  room: D203
+- crn: '23551'
+  course_code: MAT
+  course_number: 264E
+  title: Computational Mathematics
+  instructor: İrma Hacınlıyan
+  credits: 4
+  capacity: 60
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '11:30'
+  time_end: '14:29'
+  building: FEB
+  room: D104
+- crn: '23172'
+  course_code: MAT
+  course_number: '271'
+  title: Olasılık ve İstatistik
+  instructor: Ayşe Arifoğlu
+  credits: 4
+  capacity: 50
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 09:30
+  time_end: '12:29'
+  building: KMB
+  room: D203
+- crn: '23178'
+  course_code: MAT
+  course_number: '271'
+  title: Olasılık ve İstatistik
+  instructor: Taylan Maraş
+  credits: 4
+  capacity: 50
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: KMB
+  room: D301
+- crn: '24375'
+  course_code: MAT
+  course_number: '271'
+  title: Olasılık ve İstatistik
+  instructor: Fuzuli Ağrı Akçay
+  credits: 4
+  capacity: 70
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '16:59'
+  building: MEDC
+  room: ZD1
+- crn: '22510'
+  course_code: MAT
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Habibullah Uzun
+  credits: 4
+  capacity: 70
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: INB
+  room: A204
+- crn: '22513'
+  course_code: MAT
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Mustafa Sait Yazgan
+  credits: 4
+  capacity: 70
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '10:30'
+  time_end: '13:29'
+  building: INB
+  room: A204
+- crn: '23062'
+  course_code: MAT
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Halil Bayraktar
+  credits: 4
+  capacity: 80
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: FEB
+  room: D103
+- crn: '23288'
+  course_code: MAT
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Aydın Mert
+  credits: 4
+  capacity: 55
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '10:30'
+  time_end: '13:29'
+  building: DZB
+  room: —
+- crn: '23423'
+  course_code: MAT
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Aydın Mert
+  credits: 4
+  capacity: 50
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: DZB
+  room: —
+- crn: '23608'
+  course_code: MAT
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Aydın Mert
+  credits: 4
+  capacity: 50
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '12:30'
+  time_end: '15:29'
+  building: DZB
+  room: —
+- crn: '24113'
+  course_code: MAT
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Burak Karacık
+  credits: 4
+  capacity: 90
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: 09:00
+  time_end: '11:59'
+  building: MEDC
+  room: 2D18
+- crn: '24304'
+  course_code: MAT
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Aslı Tunçay Atalay
+  credits: 4
+  capacity: 40
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 09:30
+  time_end: '12:29'
+  building: MKB
+  room: D359
+- crn: '24869'
+  course_code: MAT
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Aslı Tunçay Atalay
+  credits: 4
+  capacity: 40
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '13:30'
+  time_end: '16:29'
+  building: MKB
+  room: D361B
+- crn: '25259'
+  course_code: MAT
+  course_number: 271E
+  title: Probability and Statistics
+  instructor: Ahmet Ergin
+  credits: 4
+  capacity: 50
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '13:30'
+  time_end: '16:29'
+  building: MEDC
+  room: 3D19
+- crn: '23552'
+  course_code: MAT
+  course_number: 272E
+  title: Advanced Mathematics
+  instructor: Nurettin Cenk Turgay
+  credits: 4
+  capacity: 65
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: FEB
+  room: D102
+- crn: '23553'
+  course_code: MAT
+  course_number: 272E
+  title: Advanced Mathematics
+  instructor: Ali Sait Demir
+  credits: 4
+  capacity: 60
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: FEB
+  room: D103
+- crn: '23556'
+  course_code: MAT
+  course_number: '303'
+  title: Dinamik
+  instructor: Kamil Oruçoğlu
+  credits: 3
+  capacity: 60
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: '14:00'
+  time_end: '16:59'
+  building: FEB
+  room: D205
+- crn: '23557'
+  course_code: MAT
+  course_number: 324E
+  title: Algebra
+  instructor: Ergün Yaraneri
+  credits: 3
+  capacity: 105
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: 08:30
+  time_end: '11:29'
+  building: FEB
+  room: D104
+- crn: '25293'
+  course_code: MAT
+  course_number: 335E
+  title: Programming Algorithms
+  instructor: Gökhan Göksu
+  credits: 3
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Cuma
+  time_start: 08:30
+  time_end: '12:29'
+  building: FEB
+  room: OBL3
+- crn: '23561'
+  course_code: MAT
+  course_number: 342E
+  title: Differential Geometry
+  instructor: Fatma Özdemir
+  credits: 3
+  capacity: 100
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: FEB
+  room: D104
+- crn: '25257'
+  course_code: MAT
+  course_number: 345E
+  title: Complex Analysis
+  instructor: Aybike Özer
+  credits: 3
+  capacity: 60
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '11:30'
+  time_end: '14:29'
+  building: FEB
+  room: D204
+- crn: '23562'
+  course_code: MAT
+  course_number: 368E
+  title: Mathematical Modeling
+  instructor: Saadet Seher Özer
+  credits: 3
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '13:30'
+  time_end: '16:29'
+  building: FEB
+  room: D106
+- crn: '23564'
+  course_code: MAT
+  course_number: '374'
+  title: Hes. Sürekli Ortamlar Mekaniği
+  instructor: Ahmet Kırış
+  credits: 3
+  capacity: 65
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '11:30'
+  time_end: '14:29'
+  building: FEB
+  room: D203
+- crn: '23566'
+  course_code: MAT
+  course_number: '374'
+  title: Hes. Sürekli Ortamlar Mekaniği
+  instructor: Ali Demirci
+  credits: 3
+  capacity: 65
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '11:30'
+  time_end: '14:29'
+  building: FEB
+  room: D103
+- crn: '23567'
+  course_code: MAT
+  course_number: 381E
+  title: Introduction to Data Science
+  instructor: Muhammed Kurulay
+  credits: 3
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: '14:30'
+  time_end: '17:29'
+  building: INB
+  room: B305
+- crn: '23568'
+  course_code: MAT
+  course_number: 417E
+  title: Theory of Surfaces
+  instructor: Fatma Özdemir
+  credits: 3
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Pazartesi
+  time_start: 08:30
+  time_end: '11:29'
+  building: FEB
+  room: D201
+- crn: '23569'
+  course_code: MAT
+  course_number: 423E
+  title: Numerical Solutions of ODE
+  instructor: Semra Ahmetolan
+  credits: 3
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Salı
+  time_start: '14:30'
+  time_end: '17:29'
+  building: FEB
+  room: D106
+- crn: '23571'
+  course_code: MAT
+  course_number: '438'
+  title: Matematik Tarihi
+  instructor: Murat Sarı
+  credits: 3
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: 08:30
+  time_end: '11:29'
+  building: FEB
+  room: D205
+- crn: '23572'
+  course_code: MAT
+  course_number: 448E
+  title: Number Theory
+  instructor: Ergün Yaraneri
+  credits: 3
+  capacity: 25
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '14:30'
+  time_end: '17:29'
+  building: FEB
+  room: D105
+- crn: '23573'
+  course_code: MAT
+  course_number: 472E
+  title: Computational Finance
+  instructor: Ahmet Duran
+  credits: 3
+  capacity: 40
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Perşembe
+  time_start: '11:30'
+  time_end: '14:29'
+  building: MED
+  room: B34
+- crn: '23574'
+  course_code: MAT
+  course_number: 488E
+  title: Numerical Solutions of PDE
+  instructor: Ersin Özuğurlu
+  credits: 3
+  capacity: 30
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: '12:30'
+  time_end: '15:29'
+  building: FEB
+  room: OBL3
+- crn: '25256'
+  course_code: MAT
+  course_number: 497E
+  title: Tensor Analysis
+  instructor: Füsun Zengin
+  credits: 3
+  capacity: 25
+  department: MAT
+  semester: 2025-2026 Bahar
+  day: Çarşamba
+  time_start: 08:30
+  time_end: '11:29'
+  building: FEB
+  room: L400
+enrollments:
+- student_number: 090220101
+  crn: '21993'
+- student_number: 090220101
+  crn: '22020'
+- student_number: 090220101
+  crn: '22026'
+- student_number: 090220101
+  crn: '22038'
+- student_number: 090220101
+  crn: '22039'
+- student_number: 090220102
+  crn: '21718'
+- student_number: 090220102
+  crn: '21709'
+- student_number: 090220102
+  crn: '21759'
+- student_number: 090220102
+  crn: '21802'
+- student_number: 090220102
+  crn: '21805'

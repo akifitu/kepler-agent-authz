@@ -1,0 +1,23 @@
+[project]
+name = "kepler-twin"
+version = "0.1.0"
+description = "ITU-style student information system mock (Kepler twin) for the agent authorization thesis PoC."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "sqlalchemy>=2.0",
+    "greenlet>=3.0",
+    "aiosqlite>=0.20",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.4",
+    "jinja2>=3.1",
+    "python-multipart>=0.0.9",
+    "itsdangerous>=2.2",
+    "pyyaml>=6.0",
+    "bcrypt>=4.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]

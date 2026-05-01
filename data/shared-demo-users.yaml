@@ -1,0 +1,20 @@
+users:
+  - user_id: user-alice
+    student_number: "090220101"
+    email: alice@example.edu
+    display_name: Demo Alice
+    first_name: Demo
+    last_name: Alice
+    department: Elektronik ve Haberlesme Muhendisligi
+    faculty: Elektrik-Elektronik Fakultesi
+    password: local-alice-password
+
+  - user_id: user-bob
+    student_number: "090220102"
+    email: bob@example.edu
+    display_name: Demo Bob
+    first_name: Demo
+    last_name: Bob
+    department: Elektrik Muhendisligi
+    faculty: Elektrik-Elektronik Fakultesi
+    password: local-bob-password

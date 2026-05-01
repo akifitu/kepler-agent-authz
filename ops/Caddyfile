@@ -1,0 +1,42 @@
+{
+	email {$ACME_EMAIL}
+}
+
+(security_headers) {
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "no-referrer"
+		Permissions-Policy "geolocation=(), microphone=(), camera=()"
+		-Server
+	}
+}
+
+{$ROOT_DOMAIN} {
+	import security_headers
+	redir https://{$KEPLER_DOMAIN}{uri} 308
+}
+
+{$AUTH_DOMAIN} {
+	import security_headers
+	reverse_proxy auth:8001
+}
+
+{$GATEWAY_DOMAIN} {
+	import security_headers
+	reverse_proxy gateway:8000
+}
+
+{$KEPLER_DOMAIN} {
+	import security_headers
+
+	handle_path /downloads/* {
+		root * /srv/downloads
+		file_server
+	}
+
+	handle {
+		reverse_proxy kepler-twin:9000
+	}
+}

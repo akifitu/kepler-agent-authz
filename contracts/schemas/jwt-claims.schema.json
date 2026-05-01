@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kepler.local/schemas/jwt-claims.json",
+  "title": "DelegatedAccessTokenClaims",
+  "description": "JWT payload for Kepler delegated access tokens (RFC 8693 act-claim model).",
+  "type": "object",
+  "required": ["iss", "sub", "act", "azp", "aud", "scope", "consent_id", "jti", "iat", "nbf", "exp", "risk_tier"],
+  "properties": {
+    "iss": { "type": "string", "format": "uri" },
+    "sub": { "type": "string", "description": "End user id (the human on whose behalf the agent acts)." },
+    "act": {
+      "type": "object",
+      "required": ["sub"],
+      "properties": {
+        "sub": { "type": "string", "description": "Agent client_id." },
+        "agent_version": { "type": "string" },
+        "agent_model": { "type": "string" }
+      }
+    },
+    "azp": { "type": "string", "description": "Authorized party = agent client_id." },
+    "aud": { "type": "string", "const": "kepler-gateway" },
+    "scope": { "type": "string", "description": "Space-separated scopes." },
+    "consent_id": { "type": "string" },
+    "approval_id": { "type": "string", "description": "Present for high-risk / action-bound tokens." },
+    "action": { "type": "string", "description": "Present only when token is action-bound (high-risk)." },
+    "resource": {
+      "type": "object",
+      "description": "Present only when token is action-bound (high-risk).",
+      "properties": {
+        "type": { "type": "string" },
+        "student_id": { "type": "string" },
+        "course_id": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "risk_tier": { "type": "string", "enum": ["low", "high"] },
+    "max_uses": { "type": "integer", "minimum": 1 },
+    "jti": { "type": "string" },
+    "iat": { "type": "integer" },
+    "nbf": { "type": "integer" },
+    "exp": { "type": "integer" },
+    "cnf": {
+      "type": "object",
+      "description": "Proof-of-possession confirmation (reserved for future DPoP/mTLS).",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kepler.local/schemas/consent.json",
+  "title": "Consent",
+  "type": "object",
+  "required": ["consent_id", "user_id", "agent_client_id", "scope", "risk_tier_allowed", "status", "granted_at", "expires_at", "max_uses", "current_uses"],
+  "properties": {
+    "consent_id": { "type": "string" },
+    "user_id": { "type": "string" },
+    "agent_client_id": { "type": "string" },
+    "scope": { "type": "array", "items": { "type": "string" } },
+    "action": { "type": ["string", "null"] },
+    "resource": { "type": ["object", "null"] },
+    "risk_tier_allowed": { "type": "string", "enum": ["low", "high"] },
+    "status": { "type": "string", "enum": ["pending", "active", "exhausted", "revoked", "expired", "denied"] },
+    "granted_at": { "type": "string", "format": "date-time" },
+    "expires_at": { "type": "string", "format": "date-time" },
+    "max_uses": { "type": "integer", "minimum": 1 },
+    "current_uses": { "type": "integer", "minimum": 0 },
+    "approval_evidence": {
+      "type": ["object", "null"],
+      "properties": {
+        "device_id": { "type": "string" },
+        "auth_req_id": { "type": "string" },
+        "decision": { "type": "string" },
+        "ts": { "type": "string", "format": "date-time" },
+        "signature": { "type": "string" }
+      }
+    }
+  },
+  "additionalProperties": false
+}

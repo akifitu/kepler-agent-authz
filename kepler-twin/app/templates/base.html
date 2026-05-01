@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}Kepler — Öğrenci Bilgi Sistemi{% endblock %}</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<!-- Top bar -->
+<header class="topbar">
+    <div class="topbar-left">
+        <div class="topbar-logo" style="width:38px;height:38px;background:#1a3a5c;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:16px;">K</div>
+        <span class="topbar-title">Kepler ÖBİS</span>
+    </div>
+    <div class="topbar-right">
+        <button class="topbar-help">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-3a1 1 0 00-.867.5 1 1 0 11-1.731-1A3 3 0 0113 8a3.001 3.001 0 01-2 2.83V11a1 1 0 11-2 0v-1a1 1 0 011-1 1 1 0 100-2zm0 8a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd"/></svg>
+            İTÜ YARDIM
+        </button>
+        <select class="lang-select">
+            <option selected>Türkçe</option>
+            <option>English</option>
+        </select>
+        {% if student %}
+        <div class="user-icon">{{ student.first_name[0] }}{{ student.last_name[0] }}</div>
+        <span class="topbar-username">{{ student.first_name }} {{ student.last_name }}</span>
+        <form action="/ui/logout" method="post" style="display:inline;">
+            <button type="submit" class="topbar-logout-btn" title="Çıkış Yap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            </button>
+        </form>
+        {% endif %}
+    </div>
+</header>
+
+<div class="layout">
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <div class="sidebar-section">
+            <div class="sidebar-section-title">Ders Kayıt İşlemleri</div>
+            <a href="/ui/schedule" class="sidebar-item {% if active_page == 'schedule' %}active{% endif %}">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Kayıtlı Dersler
+            </a>
+            <a href="/ui/add-course" class="sidebar-item {% if active_page == 'add-course' %}active{% endif %}">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                Ders Kayıt
+            </a>
+        </div>
+        <div class="sidebar-section">
+            <div class="sidebar-section-title">Hesap</div>
+            <a href="/ui/profile" class="sidebar-item {% if active_page == 'profile' %}active{% endif %}">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                Profilim
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main content -->
+    <main class="main">
+        {% block content %}{% endblock %}
+    </main>
+</div>
+
+{% block scripts %}{% endblock %}
+</body>
+</html>

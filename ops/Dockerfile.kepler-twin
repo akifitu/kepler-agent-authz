@@ -1,0 +1,11 @@
+FROM python:3.12-slim
+
+WORKDIR /workspace/kepler-twin
+ENV PIP_DISABLE_PIP_VERSION_CHECK=1 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+
+COPY kepler-twin /workspace/kepler-twin
+COPY data/shared-demo-users.yaml /workspace/data/shared-demo-users.yaml
+
+RUN pip install --no-cache-dir .
+
+EXPOSE 9000

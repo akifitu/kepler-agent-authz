@@ -1,0 +1,174 @@
+name: notkepler
+
+services:
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    env_file:
+      - ${NOTKEPLER_ENV_FILE:-.env.prod}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./ops/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./downloads:/srv/downloads:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      auth:
+        condition: service_healthy
+      gateway:
+        condition: service_healthy
+      kepler-twin:
+        condition: service_healthy
+
+  auth:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - ${NOTKEPLER_ENV_FILE:-.env.prod}
+    command:
+      - python
+      - -m
+      - uvicorn
+      - services.auth_server.app.main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8001"
+      - --proxy-headers
+      - --forwarded-allow-ips
+      - "*"
+    volumes:
+      - ./runtime/auth:/data/auth
+      - ./runtime/keys:/data/keys
+      - ./runtime/audit:/audit
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/readyz').read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  pdp:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - ${NOTKEPLER_ENV_FILE:-.env.prod}
+    command:
+      - python
+      - -m
+      - uvicorn
+      - services.pdp.app.main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8002"
+    volumes:
+      - ./runtime/audit:/audit
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8002/readyz').read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+
+  kepler-twin:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile.kepler-twin
+    restart: unless-stopped
+    env_file:
+      - ${NOTKEPLER_ENV_FILE:-.env.prod}
+    command:
+      - python
+      - -m
+      - uvicorn
+      - app.main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "9000"
+      - --proxy-headers
+      - --forwarded-allow-ips
+      - "*"
+    volumes:
+      - ./runtime/kepler:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9000/readyz').read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  mobile:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - ${NOTKEPLER_ENV_FILE:-.env.prod}
+    command:
+      - python
+      - -m
+      - uvicorn
+      - services.mobile_simulator.app.main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8005"
+    volumes:
+      - ./runtime/keys:/data/keys
+      - ./runtime/audit:/audit
+    depends_on:
+      auth:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8005/readyz').read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  gateway:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - ${NOTKEPLER_ENV_FILE:-.env.prod}
+    command:
+      - python
+      - -m
+      - uvicorn
+      - services.gateway.app.main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+      - --proxy-headers
+      - --forwarded-allow-ips
+      - "*"
+    volumes:
+      - ./runtime/audit:/audit
+    depends_on:
+      auth:
+        condition: service_healthy
+      pdp:
+        condition: service_healthy
+      kepler-twin:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/readyz').read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+volumes:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kepler.local/schemas/audit-event.json",
+  "title": "AuditEvent",
+  "type": "object",
+  "required": ["event_id", "event_type", "ts", "request_id", "service"],
+  "properties": {
+    "event_id": { "type": "string" },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "authz.ciba_initiated",
+        "authz.envelope_check_failed",
+        "authz.approval_pending",
+        "authz.approval_approved",
+        "authz.approval_denied",
+        "authz.approval_expired",
+        "authz.token_issued",
+        "authz.token_introspected",
+        "authz.token_revoked",
+        "authz.agent_deactivated",
+        "mobile.login_success",
+        "mobile.login_failed",
+        "mobile.logout",
+        "mobile.push_sent",
+        "device.registered",
+        "device.revoked",
+        "security.rate_limit_exceeded",
+        "consent.created",
+        "consent.consumed",
+        "consent.exhausted",
+        "consent.revoked",
+        "action.requested",
+        "action.permitted",
+        "action.denied",
+        "action.kepler_called",
+        "action.kepler_response",
+        "action.kepler_error",
+        "policy.evaluated"
+      ]
+    },
+    "ts": { "type": "string", "format": "date-time" },
+    "request_id": { "type": "string" },
+    "service": { "type": "string", "enum": ["auth-server", "gateway", "pdp", "kepler", "mobile-simulator"] },
+    "actor": {
+      "type": ["object", "null"],
+      "properties": {
+        "agent_client_id": { "type": "string" },
+        "agent_version": { "type": "string" },
+        "agent_model": { "type": "string" }
+      }
+    },
+    "subject": {
+      "type": ["object", "null"],
+      "properties": {
+        "user_id": { "type": "string" }
+      }
+    },
+    "token_jti": { "type": ["string", "null"] },
+    "consent_id": { "type": ["string", "null"] },
+    "action": { "type": ["string", "null"] },
+    "resource": { "type": ["object", "null"] },
+    "decision": { "type": ["string", "null"], "enum": ["permit", "deny", null] },
+    "reasons": { "type": "array", "items": { "type": "string" } },
+    "result": { "type": ["string", "null"], "enum": ["success", "failure", "pending", null] },
+    "error_code": { "type": ["string", "null"] },
+    "prev_event_hash": { "type": ["string", "null"] },
+    "extra": { "type": ["object", "null"], "additionalProperties": true }
+  },
+  "additionalProperties": false
+}
